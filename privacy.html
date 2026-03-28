@@ -1,0 +1,360 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy — Unreel Talent</title>
+  <meta name="description" content="Privacy Policy for Unreel Talent (Saji FZCO). Learn how we collect, use, and protect your data." />
+  <link rel="canonical" href="https://unreeltalent.ai/privacy.html" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    :root {
+      --black:     #000000;
+      --dark:      #0a0a0a;
+      --dark-2:    #111111;
+      --dark-3:    #181818;
+      --dark-4:    #1e1e1e;
+      --gold:      #C9A96E;
+      --gold-light:#d9bc8f;
+      --white:     #ffffff;
+      --white-60:  rgba(255,255,255,0.6);
+      --white-30:  rgba(255,255,255,0.3);
+      --white-10:  rgba(255,255,255,0.1);
+      --white-05:  rgba(255,255,255,0.05);
+    }
+
+    html { scroll-behavior: smooth; font-size: 16px; -webkit-font-smoothing: antialiased; }
+
+    body {
+      background-color: var(--dark);
+      color: var(--white);
+      font-family: 'Inter', sans-serif;
+      font-weight: 400;
+      line-height: 1.7;
+      overflow-x: hidden;
+    }
+
+    a { color: var(--gold); text-decoration: none; }
+    a:hover { color: var(--gold-light); }
+
+    /* ── NAV ── */
+    nav {
+      position: fixed;
+      top: 0; left: 0; right: 0;
+      z-index: 100;
+      padding: 16px 32px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      background: rgba(0,0,0,0.96);
+      backdrop-filter: blur(20px);
+      border-bottom: 1px solid var(--white-10);
+    }
+
+    .nav-logo {
+      font-family: 'Space Grotesk', sans-serif;
+      font-size: 18px;
+      font-weight: 700;
+      color: var(--white);
+      letter-spacing: -0.02em;
+    }
+    .nav-logo span { color: var(--gold); }
+
+    .nav-back {
+      font-size: 13px;
+      color: var(--white-60);
+      transition: color 0.2s;
+    }
+    .nav-back:hover { color: var(--white); }
+
+    /* ── CONTENT ── */
+    .privacy-wrapper {
+      max-width: 760px;
+      margin: 0 auto;
+      padding: 120px 24px 80px;
+    }
+
+    .privacy-header {
+      margin-bottom: 56px;
+      padding-bottom: 40px;
+      border-bottom: 1px solid var(--white-10);
+    }
+
+    .privacy-header h1 {
+      font-family: 'Space Grotesk', sans-serif;
+      font-size: clamp(32px, 5vw, 48px);
+      font-weight: 700;
+      letter-spacing: -0.03em;
+      color: var(--white);
+      margin-bottom: 12px;
+    }
+
+    .privacy-header .meta {
+      font-size: 13px;
+      color: var(--white-30);
+      letter-spacing: 0.04em;
+    }
+
+    .privacy-header .meta span {
+      display: inline-block;
+      background: var(--white-05);
+      border: 1px solid var(--white-10);
+      border-radius: 4px;
+      padding: 4px 10px;
+      margin-top: 8px;
+    }
+
+    /* ── SECTIONS ── */
+    .privacy-section {
+      margin-bottom: 48px;
+    }
+
+    .privacy-section h2 {
+      font-family: 'Space Grotesk', sans-serif;
+      font-size: 20px;
+      font-weight: 600;
+      color: var(--white);
+      margin-bottom: 16px;
+      padding-bottom: 8px;
+      border-bottom: 1px solid var(--white-05);
+      letter-spacing: -0.01em;
+    }
+
+    .privacy-section p {
+      color: var(--white-60);
+      font-size: 15px;
+      margin-bottom: 12px;
+      line-height: 1.75;
+    }
+
+    .privacy-section ul, .privacy-section ol {
+      color: var(--white-60);
+      font-size: 15px;
+      padding-left: 20px;
+      margin-bottom: 12px;
+    }
+
+    .privacy-section li {
+      margin-bottom: 8px;
+      line-height: 1.7;
+    }
+
+    .privacy-section strong {
+      color: var(--white);
+      font-weight: 600;
+    }
+
+    /* ── HIGHLIGHT BOX ── */
+    .highlight-box {
+      background: var(--dark-4);
+      border: 1px solid var(--white-10);
+      border-left: 3px solid var(--gold);
+      border-radius: 8px;
+      padding: 20px 24px;
+      margin: 20px 0;
+    }
+
+    .highlight-box p {
+      margin-bottom: 0 !important;
+      color: var(--white-60);
+      font-size: 14px;
+    }
+
+    /* ── FOOTER ── */
+    footer {
+      padding: 40px 24px;
+      background: var(--black);
+      border-top: 1px solid var(--white-10);
+      text-align: center;
+    }
+
+    .footer-copy {
+      font-size: 13px;
+      color: var(--white-30);
+      margin-bottom: 6px;
+    }
+
+    .footer-links {
+      margin-top: 12px;
+      display: flex;
+      justify-content: center;
+      gap: 20px;
+    }
+
+    .footer-links a {
+      font-size: 13px;
+      color: var(--white-30);
+      transition: color 0.2s;
+    }
+
+    .footer-links a:hover { color: var(--gold); }
+
+    @media (max-width: 600px) {
+      nav { padding: 14px 20px; }
+      .privacy-wrapper { padding: 100px 20px 60px; }
+    }
+  </style>
+</head>
+<body>
+
+  <nav>
+    <a href="/" class="nav-logo">Unreel<span>.</span></a>
+    <a href="/" class="nav-back">← Back to Home</a>
+  </nav>
+
+  <div class="privacy-wrapper">
+
+    <div class="privacy-header">
+      <h1>Privacy Policy</h1>
+      <p class="meta">
+        <span>Last updated: March 2026</span>
+      </p>
+      <p style="color: var(--white-60); margin-top: 20px; font-size: 15px;">
+        This policy explains how <strong>Saji FZCO</strong> ("Unreel Talent", "we", "us", or "our"), a company registered in Dubai, UAE, collects, uses, and protects your personal data when you use our website at <a href="https://unreeltalent.ai">unreeltalent.ai</a> or engage our services.
+      </p>
+    </div>
+
+    <!-- 1. What we collect -->
+    <div class="privacy-section">
+      <h2>1. What Data We Collect</h2>
+      <p>We keep it minimal. Here's exactly what we collect and why:</p>
+
+      <ul>
+        <li><strong>Name and email address</strong> — collected when you make a purchase through our Stan Store storefront. This is required to deliver your order and send receipts.</li>
+        <li><strong>Instagram analytics data</strong> — for brands and clients who engage us to manage AI personas, we access Instagram Insights (follower counts, reach, impressions, engagement metrics) via the Instagram Graph API. This data belongs to the managed account and is used solely for performance reporting.</li>
+        <li><strong>Usage data</strong> — standard web server logs (IP address, browser type, pages visited, referring URL). This is automatically collected by our hosting provider (Vercel) and used for security and diagnostics. We do not build individual profiles from this data.</li>
+        <li><strong>Communications</strong> — if you email us at <a href="mailto:hello@unreeltalent.ai">hello@unreeltalent.ai</a>, we keep your message to respond to your inquiry.</li>
+      </ul>
+
+      <div class="highlight-box">
+        <p>We do not collect payment card details directly. All payments are processed by Stripe via Stan Store. We never see your full card number.</p>
+      </div>
+    </div>
+
+    <!-- 2. How we use it -->
+    <div class="privacy-section">
+      <h2>2. How We Use Your Data</h2>
+      <p>We use your data only for the purposes it was collected:</p>
+      <ul>
+        <li>To fulfil orders and deliver purchased products or services</li>
+        <li>To send order confirmations and service-related communications</li>
+        <li>To generate Instagram performance reports for client personas</li>
+        <li>To respond to your inquiries and provide customer support</li>
+        <li>To maintain website security and prevent abuse</li>
+        <li>To comply with our legal obligations</li>
+      </ul>
+      <p>We do not sell your personal data. We do not use it for advertising, profiling, or any purpose unrelated to the services you engaged.</p>
+    </div>
+
+    <!-- 3. Third parties -->
+    <div class="privacy-section">
+      <h2>3. Third-Party Services</h2>
+      <p>We work with the following trusted providers to operate our services:</p>
+      <ul>
+        <li>
+          <strong>Stripe / Stan Store</strong> — processes all payments. Your payment data is handled under <a href="https://stripe.com/privacy" target="_blank" rel="noopener">Stripe's Privacy Policy</a>. We receive a transaction confirmation and your name/email to fulfil your order.
+        </li>
+        <li>
+          <strong>Instagram Graph API (Meta)</strong> — used to pull analytics for managed personas. Data accessed is limited to business account insights. Subject to <a href="https://www.facebook.com/privacy/policy" target="_blank" rel="noopener">Meta's Privacy Policy</a>.
+        </li>
+        <li>
+          <strong>Vercel</strong> — hosts our website and API. Vercel may collect standard server logs. See <a href="https://vercel.com/legal/privacy-policy" target="_blank" rel="noopener">Vercel's Privacy Policy</a>.
+        </li>
+      </ul>
+      <p>These providers are contractually required to protect your data and may not use it for their own purposes.</p>
+    </div>
+
+    <!-- 4. Cookies -->
+    <div class="privacy-section">
+      <h2>4. Cookies</h2>
+      <p>Our website uses minimal cookies:</p>
+      <ul>
+        <li><strong>Strictly necessary cookies</strong> — required for the website to function (e.g., session handling). Cannot be disabled.</li>
+        <li><strong>Analytics cookies</strong> — we use basic Vercel analytics to understand traffic patterns. No personally identifiable data is stored.</li>
+      </ul>
+      <p>We do not use advertising cookies, tracking pixels, or third-party retargeting services on this site.</p>
+      <p>You can control cookies through your browser settings. Disabling cookies may affect some website functionality.</p>
+    </div>
+
+    <!-- 5. Data retention -->
+    <div class="privacy-section">
+      <h2>5. Data Retention</h2>
+      <p>We retain your data only as long as necessary:</p>
+      <ul>
+        <li><strong>Purchase records</strong> — retained for 7 years to comply with UAE financial regulations.</li>
+        <li><strong>Email communications</strong> — retained for up to 2 years, then deleted.</li>
+        <li><strong>Instagram analytics data</strong> — retained for the duration of the service agreement, then deleted within 30 days of contract end.</li>
+        <li><strong>Server logs</strong> — automatically deleted by Vercel after 30 days.</li>
+      </ul>
+    </div>
+
+    <!-- 6. Your rights -->
+    <div class="privacy-section">
+      <h2>6. Your Rights</h2>
+      <p>Depending on your location, you may have the following rights regarding your personal data:</p>
+
+      <ul>
+        <li><strong>Right to access</strong> — request a copy of the personal data we hold about you</li>
+        <li><strong>Right to rectification</strong> — request correction of inaccurate data</li>
+        <li><strong>Right to erasure</strong> — request deletion of your data (subject to legal retention requirements)</li>
+        <li><strong>Right to restriction</strong> — request that we limit how we process your data</li>
+        <li><strong>Right to portability</strong> — receive your data in a machine-readable format</li>
+        <li><strong>Right to object</strong> — object to processing based on legitimate interests</li>
+        <li><strong>Right to opt out of sale</strong> — we do not sell your data, so this right is automatically satisfied</li>
+      </ul>
+
+      <p>These rights apply under GDPR (EU/EEA residents), UK GDPR, and CCPA (California residents), as applicable. UAE residents are protected under Federal Decree-Law No. 45 of 2021 on Personal Data Protection.</p>
+
+      <div class="highlight-box">
+        <p>To exercise any of these rights, email us at <a href="mailto:hello@unreeltalent.ai">hello@unreeltalent.ai</a>. We will respond within 30 days.</p>
+      </div>
+    </div>
+
+    <!-- 7. International transfers -->
+    <div class="privacy-section">
+      <h2>7. International Data Transfers</h2>
+      <p>We are based in Dubai, UAE. Our hosting provider (Vercel) operates global infrastructure, which means your data may be processed in the United States or European Union. Where required, we ensure appropriate safeguards are in place (such as Standard Contractual Clauses for EU data).</p>
+    </div>
+
+    <!-- 8. Children -->
+    <div class="privacy-section">
+      <h2>8. Children's Privacy</h2>
+      <p>Our services are not directed at individuals under 18 years of age. We do not knowingly collect personal data from minors. If you believe we have inadvertently collected data from a minor, please contact us immediately and we will delete it.</p>
+    </div>
+
+    <!-- 9. Changes -->
+    <div class="privacy-section">
+      <h2>9. Changes to This Policy</h2>
+      <p>We may update this Privacy Policy from time to time. Material changes will be posted on this page with an updated date. We encourage you to review this policy periodically. Continued use of our services after changes are posted constitutes acceptance of the updated policy.</p>
+    </div>
+
+    <!-- 10. Contact -->
+    <div class="privacy-section">
+      <h2>10. Contact Us</h2>
+      <p>If you have any questions, requests, or concerns about your privacy, please reach out:</p>
+      <ul>
+        <li><strong>Company:</strong> Saji FZCO</li>
+        <li><strong>Address:</strong> Dubai, United Arab Emirates</li>
+        <li><strong>Email:</strong> <a href="mailto:hello@unreeltalent.ai">hello@unreeltalent.ai</a></li>
+        <li><strong>Website:</strong> <a href="https://unreeltalent.ai">unreeltalent.ai</a></li>
+      </ul>
+      <p style="margin-top: 16px;">We aim to respond to all privacy-related inquiries within 30 days.</p>
+    </div>
+
+  </div>
+
+  <footer>
+    <p class="footer-copy">© 2026 Saji FZCO. All rights reserved. · Unreel Talent · Dubai, UAE</p>
+    <div class="footer-links">
+      <a href="/">Home</a>
+      <a href="mailto:hello@unreeltalent.ai">hello@unreeltalent.ai</a>
+      <a href="https://www.instagram.com/unreeltalent/" target="_blank" rel="noopener">@unreeltalent</a>
+    </div>
+  </footer>
+
+</body>
+</html>
